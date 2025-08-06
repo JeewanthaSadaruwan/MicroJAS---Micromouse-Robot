@@ -1,0 +1,5 @@
+../Core/Src/encoders.c:16:6:encoders_init	8	static
+../Core/Src/encoders.c:35:9:encoder_get_left_count	4	static
+../Core/Src/encoders.c:39:9:encoder_get_right_count	4	static
+../Core/Src/encoders.c:44:6:encoder_reset_counts	4	static
+../Core/Src/encoders.c:50:6:HAL_GPIO_EXTI_Callback	16	static

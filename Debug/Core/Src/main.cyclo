@@ -1,0 +1,10 @@
+../Core/Src/main.c:87:5:main	3
+../Core/Src/main.c:197:6:SystemClock_Config	3
+../Core/Src/main.c:244:13:MX_ADC2_Init	3
+../Core/Src/main.c:296:13:MX_TIM3_Init	6
+../Core/Src/main.c:355:13:MX_TIM4_Init	7
+../Core/Src/main.c:418:13:MX_TIM8_Init	9
+../Core/Src/main.c:501:13:MX_UART4_Init	2
+../Core/Src/main.c:532:13:MX_DMA_Init	1
+../Core/Src/main.c:556:13:MX_GPIO_Init	1
+../Core/Src/main.c:651:6:Error_Handler	1

@@ -1,0 +1,2 @@
+../Core/Src/buzzer.c:9:6:buzzer_on	16	static
+../Core/Src/buzzer.c:15:6:buzzer_off	8	static

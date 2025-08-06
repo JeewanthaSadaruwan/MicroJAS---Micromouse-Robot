@@ -1,0 +1,10 @@
+../Core/Src/IR_Handler.c:8:6:IR_Init	1
+../Core/Src/IR_Handler.c:21:6:IR_Emitter_On	6
+../Core/Src/IR_Handler.c:50:6:IR_Emitter_Off	1
+../Core/Src/IR_Handler.c:55:6:IR_Emitter_SetIntensity	1
+../Core/Src/IR_Handler.c:60:9:IR_Receiver_Read	5
+../Core/Src/IR_Handler.c:80:14:IR_Receiver_ReadAll	1
+../Core/Src/IR_Handler.c:92:14:IR_ReadWithEmitter	2
+../Core/Src/IR_Handler.c:113:6:IR_AllOn	1
+../Core/Src/IR_Handler.c:118:6:IR_AllOff	1
+../Core/Src/IR_Handler.c:123:6:IR_PrintStatus	1

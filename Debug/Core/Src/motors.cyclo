@@ -1,0 +1,6 @@
+../Core/Src/motors.c:14:6:motor_run	1
+../Core/Src/motors.c:37:6:motor_stop	1
+../Core/Src/motors.c:49:9:distance_to_counts	1
+../Core/Src/motors.c:54:6:motor_run_distance	1
+../Core/Src/motors.c:71:9:motor_is_target_reached	4
+../Core/Src/motors.c:88:6:test_distance_calibration	2

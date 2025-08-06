@@ -1,0 +1,3 @@
+../Core/Src/DIP.c:6:9:dip_read_switch	5
+../Core/Src/DIP.c:17:6:dip_print_status	1
+../Core/Src/DIP.c:28:9:dip_get_value	1

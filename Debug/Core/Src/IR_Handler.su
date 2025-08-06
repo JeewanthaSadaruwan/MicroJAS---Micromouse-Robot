@@ -1,0 +1,10 @@
+../Core/Src/IR_Handler.c:8:6:IR_Init	8	static
+../Core/Src/IR_Handler.c:21:6:IR_Emitter_On	24	static
+../Core/Src/IR_Handler.c:50:6:IR_Emitter_Off	16	static
+../Core/Src/IR_Handler.c:55:6:IR_Emitter_SetIntensity	16	static
+../Core/Src/IR_Handler.c:60:9:IR_Receiver_Read	16	static
+../Core/Src/IR_Handler.c:80:14:IR_Receiver_ReadAll	16	static
+../Core/Src/IR_Handler.c:92:14:IR_ReadWithEmitter	24	static
+../Core/Src/IR_Handler.c:113:6:IR_AllOn	16	static
+../Core/Src/IR_Handler.c:118:6:IR_AllOff	8	static
+../Core/Src/IR_Handler.c:123:6:IR_PrintStatus	16	static
